@@ -1,0 +1,14 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\build\\escalonamento_experimentos.exe",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\pequenas\\pequenas_n0006_m02_dominante.txt",
+    "--algoritmo",
+    "rr-ia",
+    "--quantum",
+    "1"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\":\"rr-ia\",\"status\":\"concluido\",\"n\":6,\"m\":2,\"q\":1,\"atribuicoes\":[[1],[2,3,4,5,6]],\"cargas\":[1000,30],\"makespan\":1000,\"limite_inferior\":1000,\"tempo_segundos\":2.7699978090822697e-005,\"otimo_comprovado\":true}\n",
+  "stderr": ""
+}

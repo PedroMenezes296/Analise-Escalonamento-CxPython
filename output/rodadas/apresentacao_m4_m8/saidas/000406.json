@@ -1,0 +1,16 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\.venv\\Scripts\\python.exe",
+    "-m",
+    "Python.main",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\medias\\medias_n0080_m08_dispersas.txt",
+    "--algoritmo",
+    "rr-ia",
+    "--quantum",
+    "2"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\": \"rr-ia\", \"status\": \"concluido\", \"n\": 80, \"m\": 8, \"q\": 2, \"atribuicoes\": [[1, 21, 29, 37, 42, 52, 54, 71], [2, 13, 22, 30, 38, 67, 69, 72, 79], [3, 11, 14, 25, 39, 45, 47, 65, 68, 70, 80], [4, 12, 23, 26, 40, 46, 48, 61, 66], [5, 15, 24, 33, 35, 49, 55, 59, 62, 77], [6, 16, 17, 27, 31, 34, 36, 43, 50, 56, 60, 78], [7, 9, 18, 19, 28, 32, 44, 57, 63, 73, 75], [8, 10, 20, 41, 51, 53, 58, 64, 74, 76]], \"cargas\": [437, 504, 548, 473, 517, 560, 487, 578], \"makespan\": 578, \"limite_inferior\": 513, \"tempo_segundos\": 0.000179499969817698, \"otimo_comprovado\": false}\n",
+  "stderr": ""
+}

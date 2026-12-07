@@ -1,0 +1,21 @@
+{
+  "rodada": "apresentacao_medias",
+  "instancias": 3,
+  "amostras": 108,
+  "concluidas": 108,
+  "timeouts": 0,
+  "recursos": 0,
+  "falhas": 0,
+  "instancias_otimo_conhecido": 3,
+  "configuracoes_resumidas": 36,
+  "figuras": [
+    "algoritmos_c/apresentacao_medias_tempo_por_n.png",
+    "algoritmos_c/apresentacao_medias_desvio_otimo.png",
+    "algoritmos_c/apresentacao_medias_conclusoes.png",
+    "algoritmos_python/apresentacao_medias_tempo_por_n.png",
+    "algoritmos_python/apresentacao_medias_desvio_otimo.png",
+    "algoritmos_python/apresentacao_medias_conclusoes.png",
+    "rr_ia_c_python/apresentacao_medias_tempo_linguagens.png",
+    "branch_bound_c_python/apresentacao_medias_tempo_linguagens.png"
+  ]
+}

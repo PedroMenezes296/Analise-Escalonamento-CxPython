@@ -1,0 +1,18 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\.venv\\Scripts\\python.exe",
+    "-m",
+    "Python.main",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\medias\\medias_n0080_m08_dispersas.txt",
+    "--algoritmo",
+    "exato",
+    "--quantum",
+    "1",
+    "--limite-segundos",
+    "1.0"
+  ],
+  "codigo": 3,
+  "stdout": "{\"algoritmo\": \"exato\", \"status\": \"tempo_limite\", \"n\": 80, \"m\": 8, \"q\": 1, \"atribuicoes\": [[19, 24, 47, 61, 62, 71], [26, 28, 38, 68, 75, 77], [8, 25, 35, 60, 76, 78], [13, 30, 43, 50, 65, 74, 79], [1, 9, 15, 46, 51, 64, 70, 72], [6, 11, 17, 18, 22, 29, 37, 53, 63, 66], [5, 10, 12, 20, 21, 23, 41, 42, 44, 54, 55], [2, 3, 4, 7, 14, 16, 27, 31, 32, 33, 34, 36, 39, 40, 45, 48, 49, 52, 56, 57, 58, 59, 67, 69, 73, 80]], \"cargas\": [514, 513, 513, 514, 513, 514, 513, 510], \"makespan\": 514, \"limite_inferior\": 513, \"tempo_segundos\": 1.000067500048317, \"otimo_comprovado\": false}\n",
+  "stderr": "Erro: Tempo limite atingido; resultado disponivel no JSON.\n"
+}

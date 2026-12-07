@@ -1,0 +1,16 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\build\\escalonamento_experimentos.exe",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\medias\\medias_n0020_m02_dispersas.txt",
+    "--algoritmo",
+    "exato",
+    "--quantum",
+    "1",
+    "--limite-segundos",
+    "1.0"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\":\"exato\",\"status\":\"otimo\",\"n\":20,\"m\":2,\"q\":1,\"atribuicoes\":[[3,8,10,11,14,15,20],[1,2,4,5,6,7,9,12,13,16,17,18,19]],\"cargas\":[540,541],\"makespan\":541,\"limite_inferior\":541,\"tempo_segundos\":0.00010079995263367891,\"otimo_comprovado\":true}\n",
+  "stderr": ""
+}

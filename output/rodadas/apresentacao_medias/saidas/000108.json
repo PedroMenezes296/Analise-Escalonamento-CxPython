@@ -1,0 +1,18 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-m",
+    "Python.main",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\medias\\medias_n0080_m02_dispersas.txt",
+    "--algoritmo",
+    "exato",
+    "--quantum",
+    "1",
+    "--limite-segundos",
+    "1.0"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\": \"exato\", \"status\": \"otimo\", \"n\": 80, \"m\": 2, \"q\": 1, \"atribuicoes\": [[5, 7, 8, 9, 12, 17, 19, 24, 25, 41, 42, 44, 46, 47, 49, 52, 62, 63, 67, 68, 73, 77, 80], [1, 2, 3, 4, 6, 10, 11, 13, 14, 15, 16, 18, 20, 21, 22, 23, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 43, 45, 48, 50, 51, 53, 54, 55, 56, 57, 58, 59, 60, 61, 64, 65, 66, 69, 70, 71, 72, 74, 75, 76, 78, 79]], \"cargas\": [1801, 1801], \"makespan\": 1801, \"limite_inferior\": 1801, \"tempo_segundos\": 0.007789099938236177, \"otimo_comprovado\": true}\n",
+  "stderr": ""
+}

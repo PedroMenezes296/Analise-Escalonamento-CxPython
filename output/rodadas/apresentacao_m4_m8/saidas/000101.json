@@ -1,0 +1,14 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\build\\escalonamento_experimentos.exe",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\pequenas\\pequenas_n0010_m04_dispersas.txt",
+    "--algoritmo",
+    "rr-ia",
+    "--quantum",
+    "10"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\":\"rr-ia\",\"status\":\"concluido\",\"n\":10,\"m\":4,\"q\":10,\"atribuicoes\":[[1,5,9],[2,6,10],[3,7],[4,8]],\"cargas\":[90,49,116,119],\"makespan\":119,\"limite_inferior\":96,\"tempo_segundos\":2.0600040443241596e-005,\"otimo_comprovado\":false}\n",
+  "stderr": ""
+}

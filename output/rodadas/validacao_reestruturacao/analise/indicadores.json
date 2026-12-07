@@ -1,0 +1,17 @@
+{
+  "rodada": "validacao_reestruturacao",
+  "instancias": 3,
+  "amostras": 36,
+  "concluidas": 36,
+  "timeouts": 0,
+  "recursos": 0,
+  "falhas": 0,
+  "instancias_otimo_conhecido": 3,
+  "configuracoes_resumidas": 36,
+  "figuras": [
+    "algoritmos_c/validacao_reestruturacao_desvio_otimo.png",
+    "algoritmos_c/validacao_reestruturacao_conclusoes.png",
+    "algoritmos_python/validacao_reestruturacao_desvio_otimo.png",
+    "algoritmos_python/validacao_reestruturacao_conclusoes.png"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "versao_esquema": 1,
+  "versao_coletor": "1.1",
+  "rodada": "comparacao_tamanhos",
+  "inicio_utc": "2026-12-07T00:44:32.122765+00:00",
+  "versao_gerador": "1.0",
+  "sha256_gerador": "fb06860a6c8cb4299910bab00268c530c15fe06f10290a78bfb61b1147307a84",
+  "dados": "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data",
+  "manifesto_sha256": "11d8df94efa23c602857cba2779b967c8f4d9a5bafe097d298400cfa5f8427b5",
+  "repeticoes": 3,
+  "limite_segundos": 1.0,
+  "q_exato": 1,
+  "profundidade_exato": 256,
+  "quantuns_rr": "unicos validos de 1, 2, floor(n/2), n-1, n",
+  "aquecimentos": 0,
+  "instancias": [
+    {
+      "id": "pequenas_n0006_m02_dispersas",
+      "caminho": "pequenas/pequenas_n0006_m02_dispersas.txt",
+      "classe": "pequenas",
+      "familia": "dispersas",
+      "n": "6",
+      "m": "2",
+      "semente": "43",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "65a36c304eeec474c9015e6f916bb2f84719b441c5d77b9a473cfc1630743aac",
+      "otimo_conhecido": ""
+    },
+    {
+      "id": "pequenas_n0010_m02_dispersas",
+      "caminho": "pequenas/pequenas_n0010_m02_dispersas.txt",
+      "classe": "pequenas",
+      "familia": "dispersas",
+      "n": "10",
+      "m": "2",
+      "semente": "52",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "563670e27d3272d6ccfd21c964c3360497d10dd146889f69f26b701695557bbb",
+      "otimo_conhecido": ""
+    },
+    {
+      "id": "pequenas_n0014_m02_dispersas",
+      "caminho": "pequenas/pequenas_n0014_m02_dispersas.txt",
+      "classe": "pequenas",
+      "familia": "dispersas",
+      "n": "14",
+      "m": "2",
+      "semente": "61",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "a992a6b2f8943db8f1f35096c19ac6f7e0ea0e386c9130e9d96623970d6f7daa",
+      "otimo_conhecido": ""
+    }
+  ],
+  "ordem": "manifesto; RR-IA quantuns crescentes e depois exato; repeticao; C e Python",
+  "amostras_esperadas": 108
+}

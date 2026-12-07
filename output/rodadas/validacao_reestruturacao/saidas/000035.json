@@ -1,0 +1,16 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\build\\escalonamento_experimentos.exe",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\pequenas\\pequenas_n0006_m02_dominante.txt",
+    "--algoritmo",
+    "exato",
+    "--quantum",
+    "1",
+    "--limite-segundos",
+    "1.0"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\":\"exato\",\"status\":\"otimo\",\"n\":6,\"m\":2,\"q\":1,\"atribuicoes\":[[1],[2,3,4,5,6]],\"cargas\":[1000,30],\"makespan\":1000,\"limite_inferior\":1000,\"tempo_segundos\":5.240004975348711e-005,\"otimo_comprovado\":true}\n",
+  "stderr": ""
+}

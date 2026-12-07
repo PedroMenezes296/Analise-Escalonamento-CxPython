@@ -1,0 +1,14 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\build\\escalonamento_experimentos.exe",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\medias\\medias_n0080_m02_dispersas.txt",
+    "--algoritmo",
+    "rr-ia",
+    "--quantum",
+    "2"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\":\"rr-ia\",\"status\":\"concluido\",\"n\":80,\"m\":2,\"q\":2,\"atribuicoes\":[[1,4,6,7,9,11,13,15,17,20,22,24,26,28,29,31,33,35,38,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79],[2,3,5,8,10,12,14,16,18,19,21,23,25,27,30,32,34,36,37,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80]],\"cargas\":[1764,1838],\"makespan\":1838,\"limite_inferior\":1801,\"tempo_segundos\":2.2299936972558498e-005,\"otimo_comprovado\":false}\n",
+  "stderr": ""
+}

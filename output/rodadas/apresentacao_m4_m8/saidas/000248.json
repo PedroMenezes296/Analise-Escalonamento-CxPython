@@ -1,0 +1,18 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\.venv\\Scripts\\python.exe",
+    "-m",
+    "Python.main",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\medias\\medias_n0020_m04_dispersas.txt",
+    "--algoritmo",
+    "exato",
+    "--quantum",
+    "1",
+    "--limite-segundos",
+    "1.0"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\": \"exato\", \"status\": \"otimo\", \"n\": 20, \"m\": 4, \"q\": 1, \"atribuicoes\": [[3, 5, 9, 10], [11, 13, 14, 15, 18], [2, 4, 7, 19, 20], [1, 6, 8, 12, 16, 17]], \"cargas\": [224, 224, 224, 224], \"makespan\": 224, \"limite_inferior\": 224, \"tempo_segundos\": 0.1882690000347793, \"otimo_comprovado\": true}\n",
+  "stderr": ""
+}

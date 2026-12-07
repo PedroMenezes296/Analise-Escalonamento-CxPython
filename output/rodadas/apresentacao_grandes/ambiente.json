@@ -1,0 +1,60 @@
+{
+  "sistema": "Windows-10-10.0.19045-SP0",
+  "processador": "AMD Ryzen 7 5700U with Radeon Graphics",
+  "maquina": "AMD64",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "executavel_python": "C:\\Users\\PedroMenezes\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "gcc": "gcc.exe (MinGW.org GCC-6.3.0-1) 6.3.0\nCopyright (C) 2016 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "compilador": "C:\\MinGW\\bin\\gcc.EXE",
+  "flags": [
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Wconversion",
+    "-Werror",
+    "-O2"
+  ],
+  "fontes_compiladas": [
+    "C/main.c",
+    "C/utils/utils.c",
+    "C/rr_adaptativo/rr_adaptativo.c",
+    "C/branch_bound/branch_bound.c",
+    "C/relogio/relogio.c"
+  ],
+  "fontes_sha256": {
+    "C/main.c": "3b897c7b94213b279be25771f366d6783c1ba380726a9fe811f885b87f5e7e65",
+    "C/branch_bound/branch_bound.c": "94c7b5dc8e5228feddf904cc2673153d7f600738b7a14b4b8d3c15940354d989",
+    "C/branch_bound/branch_bound.h": "43f4f66afd36e733e8c045d169c95a83cb15abbf25f8b66a71c1e20241b97732",
+    "C/relogio/relogio.c": "96424243dba8acf0078e171d789116d7d72f6195c9861eba3bc20d9403058d95",
+    "C/relogio/relogio.h": "4eea45e2dd0c41fbd2269b0dd8d70e723b03bf28347db458a06fad7cda05b0e4",
+    "C/rr_adaptativo/rr_adaptativo.c": "a5476e4d152242e5ec57698e2f56c8f1cf5c55d7b49dc1e926eeed1e1ed70bbb",
+    "C/rr_adaptativo/rr_adaptativo.h": "167527b09cd9e713dfe9bb3469c46043d23a3889b01cad4c2d315528d1045c7b",
+    "C/utils/utils.c": "4188e3fa030a790accac0e5ff71d9b66b12540d0634928f097e1554b231ff417",
+    "C/utils/utils.h": "186bf11d7a69f6fdec8589d6794270dd637e24de89c27cc2823db48a3d34d8ee",
+    "Python/main.py": "01155f875296e5ea0f466597ae9b413875e193a5ba09c8c7d1db50ade88234c8",
+    "Python/__init__.py": "a897ee760fb14870da98718581b8f03c579b1119d7725a670cff2395b0f1b255",
+    "Python/branch_bound/branch_bound.py": "08ce4a5e44d660df882aa88b2b34d2eb9507c22cf67f88229622965a8d8f0047",
+    "Python/branch_bound/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Python/rr_adaptativo/rr_adaptativo.py": "151d457185b546bfc5e749e698c0b4916105a57b30f987223969c0c391c8ec95",
+    "Python/rr_adaptativo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Python/utils/utils.py": "073a2d8a136fabc2abab6c4ffe6e5965db38ec8298e6475985a77542e89a1ab0",
+    "Python/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/coleta/executar_experimentos.py": "3d6e56f478badbc022aa8495e31c2b9872670b7f3b8d919d8039015a4b58dec4",
+    "testes/auxiliares/conferencia.py": "8d8b348b18f422252372a58a6291faa1e1e15af102f10bb26123656032b85b46",
+    "scripts/geracao/gerar_instancias.py": "fb06860a6c8cb4299910bab00268c530c15fe06f10290a78bfb61b1147307a84"
+  },
+  "executavel_c_sha256": "4ca00ed6fbab8bd31b3f1ba3c635b428364ad230dbdae512ed299e6027d82d19",
+  "cpu_logicos": 16,
+  "relogio_python": {
+    "implementation": "QueryPerformanceCounter()",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-07
+  },
+  "relogio_c": "QueryPerformanceCounter no Windows",
+  "medicao": "chamada ao algoritmo e preparacao interna; sem leitura, processo, verificacao final ou impressao",
+  "concorrencia": "uma CLI por vez; sem aquecimento; ordem de execucao preservada",
+  "memoria_bytes": 16486035456,
+  "resolucao_c_segundos": 1e-07
+}

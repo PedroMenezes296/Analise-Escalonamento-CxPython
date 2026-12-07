@@ -1,0 +1,9 @@
+{
+  "fim_utc": "2026-12-07T02:40:28.133603+00:00",
+  "amostras": 108,
+  "falhas": 0,
+  "csv_sha256": {
+    "resultados_c.csv": "c8b05ca626c547e3da5185572b82459300ab5695c7435cbf336fae729b5cbddf",
+    "resultados_python.csv": "2917d1ec989a59b55bf3fa7f25f6fa1954b73cc7094eaceac287846f18be6085"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "versao": "1.1",
+  "agregacao": "instancia/checksum, linguagem, algoritmo e q; mediana so de concluidas",
+  "makespan_tabela": "melhor solucao viavel observada, incluindo incumbentes interrompidas; situacoes em colunas separadas",
+  "filtros": "graficos por linguagem, familia e m; q=1; tempo com 3 tamanhos, ou 5 para matriz; falhas fora das medianas",
+  "otimos": "somente provas para o mesmo checksum; conflitos bloqueiam a analise",
+  "ausencias": "campo CSV vazio; nao substituido por zero",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "fontes_brutas_sha256": {
+    "resultados_c.csv": "aa48618c1909b1d3c217b851b7d903f7089d451d744b272ab9e91f01078bc935",
+    "resultados_python.csv": "d3ebf76b7bc6cf5036bc499c78f64c7c01e3c8bf217ad39be3a041c879f9b333"
+  },
+  "matplotlib": "3.10.7"
+}

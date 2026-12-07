@@ -1,0 +1,16 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\.venv\\Scripts\\python.exe",
+    "-m",
+    "Python.main",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\pequenas\\pequenas_n0006_m04_dispersas.txt",
+    "--algoritmo",
+    "rr-ia",
+    "--quantum",
+    "1"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\": \"rr-ia\", \"status\": \"concluido\", \"n\": 6, \"m\": 4, \"q\": 1, \"atribuicoes\": [[1, 6], [2], [3, 5], [4]], \"cargas\": [40, 52, 82, 76], \"makespan\": 82, \"limite_inferior\": 76, \"tempo_segundos\": 5.0699920393526554e-05, \"otimo_comprovado\": false}\n",
+  "stderr": ""
+}

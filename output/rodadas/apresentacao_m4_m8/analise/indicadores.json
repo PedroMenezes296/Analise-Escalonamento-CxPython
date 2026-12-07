@@ -1,0 +1,21 @@
+{
+  "rodada": "apresentacao_m4_m8",
+  "instancias": 18,
+  "amostras": 648,
+  "concluidas": 609,
+  "timeouts": 15,
+  "recursos": 24,
+  "falhas": 0,
+  "instancias_otimo_conhecido": 12,
+  "configuracoes_resumidas": 216,
+  "figuras": [
+    "algoritmos_c/apresentacao_m4_m8_tempo_por_n.png",
+    "algoritmos_c/apresentacao_m4_m8_desvio_otimo.png",
+    "algoritmos_c/apresentacao_m4_m8_conclusoes.png",
+    "algoritmos_python/apresentacao_m4_m8_tempo_por_n.png",
+    "algoritmos_python/apresentacao_m4_m8_desvio_otimo.png",
+    "algoritmos_python/apresentacao_m4_m8_conclusoes.png",
+    "rr_ia_c_python/apresentacao_m4_m8_tempo_linguagens.png",
+    "branch_bound_c_python/apresentacao_m4_m8_tempo_linguagens.png"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\.venv\\Scripts\\python.exe",
+    "-m",
+    "Python.main",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\pequenas\\pequenas_n0010_m08_dispersas.txt",
+    "--algoritmo",
+    "exato",
+    "--quantum",
+    "1",
+    "--limite-segundos",
+    "1.0"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\": \"exato\", \"status\": \"otimo\", \"n\": 10, \"m\": 8, \"q\": 1, \"atribuicoes\": [[1], [2], [3], [4], [5], [6], [7, 9], [8, 10]], \"cargas\": [75, 26, 27, 95, 83, 26, 64, 77], \"makespan\": 95, \"limite_inferior\": 95, \"tempo_segundos\": 9.089999366551638e-05, \"otimo_comprovado\": true}\n",
+  "stderr": ""
+}

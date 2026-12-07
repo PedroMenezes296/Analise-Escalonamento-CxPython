@@ -1,0 +1,16 @@
+{
+  "comando": [
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\build\\escalonamento_experimentos.exe",
+    "--entrada",
+    "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data\\pequenas\\pequenas_n0006_m04_dispersas.txt",
+    "--algoritmo",
+    "exato",
+    "--quantum",
+    "1",
+    "--limite-segundos",
+    "1.0"
+  ],
+  "codigo": 0,
+  "stdout": "{\"algoritmo\":\"exato\",\"status\":\"otimo\",\"n\":6,\"m\":4,\"q\":1,\"atribuicoes\":[[4],[5],[1,2,3],[6]],\"cargas\":[76,76,68,30],\"makespan\":76,\"limite_inferior\":76,\"tempo_segundos\":5.0099915824830532e-005,\"otimo_comprovado\":true}\n",
+  "stderr": ""
+}

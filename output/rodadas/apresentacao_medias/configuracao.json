@@ -1,0 +1,56 @@
+{
+  "versao_esquema": 1,
+  "versao_coletor": "1.1",
+  "rodada": "apresentacao_medias",
+  "inicio_utc": "2026-12-07T02:40:10.477770+00:00",
+  "versao_gerador": "1.0",
+  "sha256_gerador": "fb06860a6c8cb4299910bab00268c530c15fe06f10290a78bfb61b1147307a84",
+  "dados": "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data",
+  "manifesto_sha256": "11d8df94efa23c602857cba2779b967c8f4d9a5bafe097d298400cfa5f8427b5",
+  "repeticoes": 3,
+  "limite_segundos": 1.0,
+  "q_exato": 1,
+  "profundidade_exato": 256,
+  "quantuns_rr": "unicos validos de 1, 2, floor(n/2), n-1, n",
+  "aquecimentos": 0,
+  "instancias": [
+    {
+      "id": "medias_n0020_m02_dispersas",
+      "caminho": "medias/medias_n0020_m02_dispersas.txt",
+      "classe": "medias",
+      "familia": "dispersas",
+      "n": "20",
+      "m": "2",
+      "semente": "70",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "0f7cd470b187674fffc0c20e018542ec852a9b30a4ac92973c492c77ee0b47a4",
+      "otimo_conhecido": ""
+    },
+    {
+      "id": "medias_n0040_m02_dispersas",
+      "caminho": "medias/medias_n0040_m02_dispersas.txt",
+      "classe": "medias",
+      "familia": "dispersas",
+      "n": "40",
+      "m": "2",
+      "semente": "79",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "204eb872c1185efa08b5eac81717d7f808a21085b20b807c2c9dcdbb86db3886",
+      "otimo_conhecido": ""
+    },
+    {
+      "id": "medias_n0080_m02_dispersas",
+      "caminho": "medias/medias_n0080_m02_dispersas.txt",
+      "classe": "medias",
+      "familia": "dispersas",
+      "n": "80",
+      "m": "2",
+      "semente": "88",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "7f908912eb7df840d5f33427a25947f778ea03c23218fcb490c1dc9c2b04f37f",
+      "otimo_conhecido": ""
+    }
+  ],
+  "ordem": "manifesto; RR-IA quantuns crescentes e depois exato; repeticao; C e Python",
+  "amostras_esperadas": 108
+}

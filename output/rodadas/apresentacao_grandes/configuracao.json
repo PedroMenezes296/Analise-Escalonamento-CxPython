@@ -1,0 +1,56 @@
+{
+  "versao_esquema": 1,
+  "versao_coletor": "1.1",
+  "rodada": "apresentacao_grandes",
+  "inicio_utc": "2026-12-07T02:40:37.911016+00:00",
+  "versao_gerador": "1.0",
+  "sha256_gerador": "fb06860a6c8cb4299910bab00268c530c15fe06f10290a78bfb61b1147307a84",
+  "dados": "C:\\Users\\PedroMenezes\\Documents\\EngenhariaDeComputacao\\Problemas&Algortimos\\ProjetoFinal\\data",
+  "manifesto_sha256": "11d8df94efa23c602857cba2779b967c8f4d9a5bafe097d298400cfa5f8427b5",
+  "repeticoes": 3,
+  "limite_segundos": 1.0,
+  "q_exato": 1,
+  "profundidade_exato": 256,
+  "quantuns_rr": "unicos validos de 1, 2, floor(n/2), n-1, n",
+  "aquecimentos": 0,
+  "instancias": [
+    {
+      "id": "grandes_n0200_m02_dispersas",
+      "caminho": "grandes/grandes_n0200_m02_dispersas.txt",
+      "classe": "grandes",
+      "familia": "dispersas",
+      "n": "200",
+      "m": "2",
+      "semente": "97",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "a52ba9d04431cadaaac58e59af2f2535e971bf329c8f4b145de670fa2832bd8f",
+      "otimo_conhecido": ""
+    },
+    {
+      "id": "grandes_n0500_m02_dispersas",
+      "caminho": "grandes/grandes_n0500_m02_dispersas.txt",
+      "classe": "grandes",
+      "familia": "dispersas",
+      "n": "500",
+      "m": "2",
+      "semente": "106",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "574601cd4e519f8418078627641c324abfc802ab42e1aa3db7ec36d5913f3626",
+      "otimo_conhecido": ""
+    },
+    {
+      "id": "grandes_n1000_m02_dispersas",
+      "caminho": "grandes/grandes_n1000_m02_dispersas.txt",
+      "classe": "grandes",
+      "familia": "dispersas",
+      "n": "1000",
+      "m": "2",
+      "semente": "115",
+      "regra": "n inteiros uniformes inclusivos entre 1 e 100",
+      "sha256": "fc40be30b7b9720ed6f2a7ef2d9278a55e6a9b530e246c8a0a1d4710577418fa",
+      "otimo_conhecido": ""
+    }
+  ],
+  "ordem": "manifesto; RR-IA quantuns crescentes e depois exato; repeticao; C e Python",
+  "amostras_esperadas": 108
+}

@@ -1,0 +1,3 @@
+# Algoritmos, coleta e testes usam apenas a biblioteca padrão.
+# Dependência opcional para gerar gráficos.
+matplotlib==3.10.7
