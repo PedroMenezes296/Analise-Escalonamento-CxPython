@@ -1,8 +1,8 @@
 # Spec macro — Escalonamento de tarefas em múltiplos processadores
 
-**Versão:** 1.6, roteiro consolidado em 07/12/2026.  
+**Versão:** 1.8, rechecagem do prazo em `m=8` em 07/12/2026.  
 **Projeto:** Problemas e Algoritmos — Pedro Menezes e Rodrigo Peraça Jr.  
-**Situação:** módulos, dados, scripts, testes e saídas reorganizados. O roteiro usa quatro rodadas disponíveis para comparar `m=2`, `4` e `8`; os dados brutos da matriz principal e da rechecagem não estão no projeto atual.
+**Situação:** módulos, dados, scripts, testes e saídas reorganizados. O roteiro usa quatro rodadas iniciais e rechecagens separadas de profundidade e prazo para comparar `m=2`, `4` e `8`; os dados brutos da antiga matriz principal e de sua antiga rechecagem não estão no projeto atual.
 
 <a id="uso"></a>
 
@@ -80,7 +80,7 @@ A versão de decisão pergunta se existe atribuição com makespan no máximo `K
 | Validação integrada adicional | Implementada e validada | 103 configurações, 412 chamadas e erros/interrupções conferidos |
 | Conjunto experimental | Implementado e validado | 81 arquivos de desempenho, quatro manuais, manifesto e reprodução |
 | Experimentos e métricas | Implementados; rodada completa finalizada | 4.860 amostras; duas falhas externas preservadas e rechecagem separada |
-| Análise e gráficos | Revisados nas rodadas disponíveis; roteiro consolidado para m=2, 4 e 8 | Quatro grupos de análise e 12 figuras adicionais para a apresentação, cada uma com Markdown |
+| Análise e gráficos | Revisados nas rodadas disponíveis; roteiro consolidado para m=2, 4 e 8 | Quatro grupos de análise e 12 figuras adicionais para a apresentação, atualizadas com as duas rechecagens |
 | Nova organização do projeto | Implementada | Etapas e limites de validação na seção 13 |
 
 As contagens anteriores são registros históricos. A seção 13 distingue as verificações executadas nesta reestruturação da matriz ampla ainda pendente.
@@ -761,3 +761,19 @@ Para esclarecer os valores ausentes nas tabelas das entradas grandes, foram exec
 Por pedido do usuário, a Parte 1 de `Apresentacao/apresentacao_problema3.md` passou a mostrar uma tabela com os nove tamanhos para cada `m=2`, `4` e `8`, seguida somente dos gráficos de tempo e desvio ao ótimo em C. A antiga seção de resultados principais em Python foi retirada. A Parte 2 compara C e Python dentro de cada algoritmo, com os nove tamanhos e os três valores de `m`. O script `scripts/analise/graficos.py` gera 12 PNGs consolidados e um Markdown explicativo por figura com `python -m scripts.analise.graficos --apresentacao output`. Os gráficos usam os resumos das quatro rodadas sem modificar os dados brutos; `q=1` e a família dispersa ficam fixos. Medianas usam só conclusões, ótimo e desvio exigem prova, e resultados ausentes permanecem ausentes. Cada valor de `m` utiliza arquivos de entrada próprios e as rodadas não foram coletadas simultaneamente.
 
 A rodada `apresentacao_m4_m8` mediu os mesmos `n=6, 10, 14, 20, 40, 80, 200, 500, 1000` usados para `m=2`, agora com `m=4` e `m=8`: 18 instâncias, três repetições por configuração, `q` conforme o coletor e prazo de 1 segundo para o exato. Foram gravadas 648 amostras: 609 conclusões, 15 interrupções por prazo, 24 por limite de recursos e zero falhas externas. A análise registrou ótimo comprovado para 12 instâncias. O exato em Python com `m=8, n=20` atingiu o prazo nas três tentativas, enquanto C comprovou o ótimo nas três; em `m=8, n=40` e `80`, ambas as linguagens atingiram o prazo. Para `n=500` e `1000`, ambas atingiram o limite de recursos em `m=4` e `8`. Os resumos e gráficos foram gerados; por pedido explícito, nenhuma suíte de testes ou validação adicional foi executada nesta alteração. A inspeção dos artefatos continua sendo uma limitação desta entrega.
+
+### Rechecagem dos limites em 07/12/2026
+
+O usuário pediu investigar por que a busca exata não comprovava o ótimo em `n=500` e `1000`, aumentar os limites somente nesses casos e atualizar a apresentação se houvesse prova. O teto padrão da busca é 256 tarefas atribuídas (`BB-R10`). As 18 tentativas originais do exato nessas seis entradas, em C e Python, retornaram `limite_recursos` antes de completar a busca; os resultados tinham incumbentes viáveis, sem prova. O prazo original era de 1 segundo. Em outras configurações de `m=8`, `n=20`, `40` e `80`, houve `tempo_limite`, que é um tipo distinto de interrupção.
+
+Foi feita uma rodada isolada `output/rodadas/rechecagem_profundidade/` para as seis entradas dispersas com `m=2`, `4`, `8` e `n=500`, `1000`: três repetições por linguagem e entrada, `q=1`, profundidade `n+1` e prazo de 10 segundos. Em Python, somente o processo experimental elevou explicitamente o limite de recursão do interpretador para comportar a profundidade solicitada; o padrão da API e das CLIs permanece em 256. Em C, uma chamada direta da API usou a mesma configuração. Foram obtidas **36 conclusões ótimas em 36 tentativas**, com `Cmax=LB` e solução conferida pelo verificador do projeto. Os ótimos, por `(m,n)`, são `(2,500)=12636`, `(2,1000)=25498`, `(4,500)=6336`, `(4,1000)=12654`, `(8,500)=3220` e `(8,1000)=6193`. O CSV individual registra entrada, checksum, parâmetros, status, makespan, LB e tempo. Os dados brutos originais não foram modificados.
+
+O roteiro `Apresentacao/apresentacao_problema3.md` e os 12 gráficos consolidados passaram a mostrar as medianas da rechecagem para o exato somente em `n=500` e `1000`; as medianas do RR-IA e dos demais tamanhos continuam nas rodadas iniciais. Assim, a série da apresentação reúne protocolos coletados em momentos diferentes e com limites diferentes. Esta ressalva está registrada no roteiro e nos Markdown dos gráficos. O gerador `scripts/analise/graficos.py` lê as quatro rodadas iniciais e o CSV da rechecagem, exige três provas consistentes por configuração e não altera os CSVs originais. Por pedido explícito, a suíte de testes não foi executada nesta etapa; a validação efetiva consistiu nas 36 execuções com conferência das soluções e na geração dos gráficos. A inspeção visual das imagens segue pendente.
+
+### Rechecagem do prazo para `m=8`, `n=40` e `80` em 07/12/2026
+
+O usuário pediu verificar os dois tamanhos médios com `m=8` que não haviam obtido prova. A profundidade padrão de 256 tarefas é maior que ambos os tamanhos, portanto o limite original de 1 segundo foi a interrupção efetiva: as três tentativas por linguagem e tamanho retornaram `tempo_limite`, sem `limite_recursos`. As incumbentes originais foram 306 para `n=40`, com LB 305, e 514 para `n=80`, com LB 513.
+
+A rodada isolada `output/rodadas/rechecagem_tempo_m8/` manteve `q=1` e profundidade 256 e aumentou o prazo. Em C, `n=40` retornou `tempo_limite` após tentativas de 10, 30 e 60 segundos, preservando makespan 306; o ótimo continua desconhecido. Em `n=80`, C retornou `tempo_limite` com prazo de 10 segundos e comprovou **ótimo 513 = LB** em 27,445403 segundos numa tentativa com prazo de 30 segundos. Em Python, uma tentativa por tamanho com prazo de 10 segundos também retornou `tempo_limite`, com makespans 306 e 514. As soluções devolvidas foram conferidas por `validar_solucao`. São tentativas pontuais, sem mediana de três conclusões. Os dados originais não foram alterados.
+
+O roteiro e os gráficos consolidados foram atualizados para indicar o ótimo e o desvio de `m=8, n=80`, sem inventar um tempo mediano de conclusão nas execuções originais de C ou Python. O gráfico de tempo continua sem ponto do exato em `n=40` e `80`; o gráfico de desvio em C passa a incluir `n=80`. O gerador lê a prova isolada e confere o checksum da entrada. A suíte de testes não foi executada, conforme o pedido anterior do usuário; esta etapa foi validada pelas execuções pontuais, pela conferência das soluções e pela geração dos gráficos. Os gráficos consolidados de tempo e desvio em C para `m=8` foram inspecionados visualmente; os demais gráficos não foram reabertos nesta etapa.

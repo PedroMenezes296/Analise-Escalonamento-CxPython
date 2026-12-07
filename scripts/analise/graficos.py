@@ -235,6 +235,58 @@ def criar_graficos_apresentacao(raiz):
                     raise ValueError(f"Configuração repetida: {chave}")
                 dados[chave] = linha
 
+    rechecagens = defaultdict(list)
+    caminho = raiz / "rodadas/rechecagem_profundidade/resultados.csv"
+    with caminho.open(encoding="utf-8", newline="") as arquivo:
+        for linha in csv.DictReader(arquivo):
+            chave = (int(linha["m"]), int(linha["n"]), linha["linguagem"])
+            rechecagens[chave].append(linha)
+    esperadas = {(m, n, linguagem) for m in (2, 4, 8)
+                 for n in (500, 1000) for linguagem in ("C", "Python")}
+    if set(rechecagens) != esperadas:
+        raise ValueError("A rechecagem não contém as 12 configurações esperadas.")
+    for (m, n, linguagem), linhas in rechecagens.items():
+        original = dados[m, n, linguagem, "exato"]
+        otimos = {linha["makespan"] for linha in linhas}
+        if (len(linhas) != 3 or {linha["repeticao"] for linha in linhas} != {"1", "2", "3"}
+                or any(linha["sha256"] != original["sha256"] or linha["q"] != "1"
+                       or linha["status"] != "otimo" or linha["otimo_comprovado"] != "1"
+                       or linha["makespan"] != linha["limite_inferior"] for linha in linhas)
+                or len(otimos) != 1):
+            raise ValueError(f"Rechecagem inconsistente: m={m}, n={n}, {linguagem}")
+        exato = original.copy()
+        exato.update(tempo_mediano_segundos=median(float(linha["tempo_segundos"])
+                                                   for linha in linhas),
+                     makespan=next(iter(otimos)), otimo=next(iter(otimos)),
+                     concluidas="3", recursos="0", timeouts="0")
+        dados[m, n, linguagem, "exato"] = exato
+        rr = dados[m, n, linguagem, "rr-ia"].copy()
+        rr["otimo"] = exato["otimo"]
+        rr["desvio_otimo_percentual"] = (
+            (int(rr["makespan"]) / int(exato["otimo"]) - 1) * 100
+        )
+        dados[m, n, linguagem, "rr-ia"] = rr
+
+    # Uma prova isolada fornece o ótimo, sem criar uma mediana de conclusão.
+    caminho = raiz / "rodadas/rechecagem_tempo_m8/resultados.csv"
+    with caminho.open(encoding="utf-8", newline="") as arquivo:
+        provas = [linha for linha in csv.DictReader(arquivo)
+                  if linha["m"] == "8" and linha["n"] == "80"
+                  and linha["linguagem"] == "C" and linha["status"] == "otimo"]
+    if len(provas) != 1 or provas[0]["makespan"] != provas[0]["limite_inferior"]:
+        raise ValueError("Prova isolada de m=8, n=80 ausente ou inconsistente.")
+    otimo = provas[0]["makespan"]
+    for linguagem in ("C", "Python"):
+        exato = dados[8, 80, linguagem, "exato"].copy()
+        if provas[0]["sha256"] != exato["sha256"]:
+            raise ValueError("A prova isolada usa outra entrada.")
+        exato["otimo"] = otimo
+        dados[8, 80, linguagem, "exato"] = exato
+        rr = dados[8, 80, linguagem, "rr-ia"].copy()
+        rr["otimo"] = otimo
+        rr["desvio_otimo_percentual"] = (int(rr["makespan"]) / int(otimo) - 1) * 100
+        dados[8, 80, linguagem, "rr-ia"] = rr
+
     tamanhos = (6, 10, 14, 20, 40, 80, 200, 500, 1000)
     cores = {"C": "#167a80", "Python": "#c16b25",
              "rr-ia": "#167a80", "exato": "#c16b25"}
@@ -248,8 +300,14 @@ def criar_graficos_apresentacao(raiz):
         (pasta / f"{nome}.md").write_text(
             f"# {titulo}\n\n![{titulo}]({nome}.png)\n\n{explicacao}\n\n"
             "Fonte: resumos das rodadas `comparacao_tamanhos`, `apresentacao_medias`, "
-            "`apresentacao_grandes` e `apresentacao_m4_m8`. Cada ponto usa três "
-            "repetições da mesma entrada dispersa; medianas incluem apenas conclusões. "
+            "`apresentacao_grandes` e `apresentacao_m4_m8`, mais a rechecagem "
+            "`rechecagem_profundidade` para o exato com n=500 e 1000 e a prova "
+            "isolada em `rechecagem_tempo_m8` para m=8, n=80. Cada ponto de tempo "
+            "usa três repetições da mesma entrada dispersa; medianas incluem apenas "
+            "conclusões. A rechecagem do exato usou profundidade n+1 e prazo de 10 s; "
+            "as medições anteriores usaram profundidade 256 e prazo de 1 s. "
+            "A prova isolada de m=8, n=80 informa o ótimo e o desvio, mas deixa "
+            "ausente a mediana de tempo da busca interrompida na rodada original. "
             "As rodadas foram coletadas separadamente.\n", encoding="utf-8")
         arquivos.append(pasta / f"{nome}.png")
 

@@ -1,0 +1,8 @@
+arquivo,sha256,n,m,linguagem,q,limite_profundidade,limite_segundos,status,makespan,limite_inferior,tempo_segundos,otimo_comprovado
+medias/medias_n0040_m08_dispersas.txt,3b67554298a025c8f78eeb4ffa44bdd408777922537bd2397466bd38029f8aa3,40,8,C,1,256,10,tempo_limite,306,305,10.000008,0
+medias/medias_n0040_m08_dispersas.txt,3b67554298a025c8f78eeb4ffa44bdd408777922537bd2397466bd38029f8aa3,40,8,C,1,256,30,tempo_limite,306,305,30.000011,0
+medias/medias_n0040_m08_dispersas.txt,3b67554298a025c8f78eeb4ffa44bdd408777922537bd2397466bd38029f8aa3,40,8,C,1,256,60,tempo_limite,306,305,60.001101,0
+medias/medias_n0040_m08_dispersas.txt,3b67554298a025c8f78eeb4ffa44bdd408777922537bd2397466bd38029f8aa3,40,8,Python,1,256,10,tempo_limite,306,305,10.000047,0
+medias/medias_n0080_m08_dispersas.txt,adf93adab874c980600bc90aa336bd50c437d1d34c0d5d9584aeebf962c182ce,80,8,C,1,256,10,tempo_limite,514,513,10.000015,0
+medias/medias_n0080_m08_dispersas.txt,adf93adab874c980600bc90aa336bd50c437d1d34c0d5d9584aeebf962c182ce,80,8,C,1,256,30,otimo,513,513,27.445403,1
+medias/medias_n0080_m08_dispersas.txt,adf93adab874c980600bc90aa336bd50c437d1d34c0d5d9584aeebf962c182ce,80,8,Python,1,256,10,tempo_limite,514,513,10.000102,0
